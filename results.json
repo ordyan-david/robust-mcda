@@ -1,0 +1,2976 @@
+{
+  "status": "all numbers are synthetic; no empirical effect or statistical coverage asserted",
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "Затраты на программу",
+      "unit": "млн руб.",
+      "direction": "min",
+      "anchors": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "Сокращение годового времени простоев",
+      "unit": "%",
+      "direction": "max",
+      "anchors": [
+        0,
+        40
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "Сокращение удельного энергопотребления",
+      "unit": "%",
+      "direction": "max",
+      "anchors": [
+        0,
+        20
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "Срок внедрения",
+      "unit": "нед.",
+      "direction": "min",
+      "anchors": [
+        4,
+        16
+      ]
+    }
+  ],
+  "constraints": {
+    "maximum_cost_million_rub": 8.5,
+    "maximum_implementation_weeks": 12
+  },
+  "weights": {
+    "nominal": [
+      0.3,
+      0.35,
+      0.2,
+      0.15
+    ],
+    "lower": [
+      0.25,
+      0.3,
+      0.15,
+      0.1
+    ],
+    "upper": [
+      0.35,
+      0.4,
+      0.25,
+      0.2
+    ],
+    "sum": 1
+  },
+  "tolerance": 0.08,
+  "data": [
+    {
+      "id": "A1",
+      "nominal": [
+        5.0,
+        18,
+        7,
+        6
+      ],
+      "half_width": [
+        0.2,
+        1,
+        0.5,
+        0.5
+      ],
+      "lower": [
+        4.8,
+        17,
+        6.5,
+        5.5
+      ],
+      "upper": [
+        5.2,
+        19,
+        7.5,
+        6.5
+      ],
+      "robust_feasible": true
+    },
+    {
+      "id": "A2",
+      "nominal": [
+        6.2,
+        33,
+        14,
+        8
+      ],
+      "half_width": [
+        0.8,
+        6,
+        4,
+        1.5
+      ],
+      "lower": [
+        5.4,
+        27,
+        10,
+        6.5
+      ],
+      "upper": [
+        7.0,
+        39,
+        18,
+        9.5
+      ],
+      "robust_feasible": true
+    },
+    {
+      "id": "A3",
+      "nominal": [
+        6.0,
+        29,
+        13,
+        8
+      ],
+      "half_width": [
+        0.2,
+        1.5,
+        1,
+        0.5
+      ],
+      "lower": [
+        5.8,
+        27.5,
+        12,
+        7.5
+      ],
+      "upper": [
+        6.2,
+        30.5,
+        14,
+        8.5
+      ],
+      "robust_feasible": true
+    },
+    {
+      "id": "A4",
+      "nominal": [
+        5.6,
+        27,
+        10,
+        9
+      ],
+      "half_width": [
+        0.4,
+        2,
+        1,
+        0.5
+      ],
+      "lower": [
+        5.199999999999999,
+        25,
+        9,
+        8.5
+      ],
+      "upper": [
+        6.0,
+        29,
+        11,
+        9.5
+      ],
+      "robust_feasible": true
+    },
+    {
+      "id": "A5",
+      "nominal": [
+        8.2,
+        38,
+        19,
+        10
+      ],
+      "half_width": [
+        0.8,
+        2,
+        1,
+        1
+      ],
+      "lower": [
+        7.3999999999999995,
+        36,
+        18,
+        9
+      ],
+      "upper": [
+        9.0,
+        40,
+        20,
+        11
+      ],
+      "robust_feasible": false
+    },
+    {
+      "id": "A6",
+      "nominal": [
+        7.0,
+        35,
+        16,
+        11
+      ],
+      "half_width": [
+        0.4,
+        3,
+        2,
+        2
+      ],
+      "lower": [
+        6.6,
+        32,
+        14,
+        9
+      ],
+      "upper": [
+        7.4,
+        38,
+        18,
+        13
+      ],
+      "robust_feasible": false
+    }
+  ],
+  "cases": {
+    "nominal": {
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_upper": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "regret": 0.11624999999999994,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "regret": 0,
+          "worst_challenger": null,
+          "worst_weights": null
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "regret": 0.03499999999999998,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_upper": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "regret": 0.07499999999999991,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.11624999999999994,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.08124999999999996,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.041250000000000016,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": -0.11624999999999994,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": -0.03499999999999998,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": -0.07499999999999991,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.08124999999999996,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.03499999999999998,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": -0.03999999999999994,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": -0.041250000000000016,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.07499999999999991,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.03999999999999994,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 1.3877787807814457e-17
+    },
+    "weights_only": {
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_upper": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "regret": 0.17083333333333328,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "regret": 0,
+          "worst_challenger": null,
+          "worst_weights": null
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "regret": 0.044166666666666646,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_upper": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "regret": 0.09333333333333324,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.17083333333333328,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.12666666666666662,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.07750000000000001,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": -0.061666666666666606,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": -0.02583333333333332,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": -0.05666666666666658,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.03583333333333329,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.044166666666666646,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": -0.027499999999999934,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": -0.005000000000000015,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.09333333333333324,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.05249999999999994,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 6.938893903907228e-18
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 2.7755575615628914e-17
+    },
+    "data_only": {
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.7999999999999999,
+            0.425,
+            0.325,
+            0.7916666666666666
+          ],
+          "normalized_upper": [
+            0.8666666666666667,
+            0.475,
+            0.375,
+            0.875
+          ],
+          "regret": 0.2975,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5,
+            0.675,
+            0.5,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.7666666666666666,
+            0.975,
+            0.9,
+            0.7916666666666666
+          ],
+          "regret": 0.15562499999999999,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.6875,
+            0.6,
+            0.625
+          ],
+          "normalized_upper": [
+            0.7000000000000001,
+            0.7625,
+            0.7,
+            0.7083333333333334
+          ],
+          "regret": 0.225625,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.625,
+            0.45,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.8000000000000002,
+            0.725,
+            0.55,
+            0.625
+          ],
+          "regret": 0.27999999999999997,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.2975,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.15062500000000004,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.12500000000000008,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.06499999999999997,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.15562499999999999,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.13000000000000003,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.011874999999999976,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.225625,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.053125000000000054,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.04250000000000001,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.27999999999999997,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.13312500000000002,
+          "weights": [
+            0.3,
+            0.35,
+            0.2,
+            0.15
+          ],
+          "lp_error": 0.0
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.15562499999999999,
+      "decision": "refine_inputs",
+      "max_lp_error": 2.7755575615628914e-17
+    },
+    "both": {
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.7999999999999999,
+            0.425,
+            0.325,
+            0.7916666666666666
+          ],
+          "normalized_upper": [
+            0.8666666666666667,
+            0.475,
+            0.375,
+            0.875
+          ],
+          "regret": 0.3554166666666666,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5,
+            0.675,
+            0.5,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.7666666666666666,
+            0.975,
+            0.9,
+            0.7916666666666666
+          ],
+          "regret": 0.16291666666666665,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.6875,
+            0.6,
+            0.625
+          ],
+          "normalized_upper": [
+            0.7000000000000001,
+            0.7625,
+            0.7,
+            0.7083333333333334
+          ],
+          "regret": 0.23999999999999996,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.625,
+            0.45,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.8000000000000002,
+            0.725,
+            0.55,
+            0.625
+          ],
+          "regret": 0.30249999999999994,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.3554166666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 1.1102230246251565e-16
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.19541666666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.15958333333333338,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.11624999999999998,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.16291666666666665,
+          "weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.14416666666666672,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": 0.034166666666666685,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.23999999999999996,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.0658333333333334,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.08041666666666669,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.30249999999999994,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 5.551115123125783e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.14541666666666667,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 2.7755575615628914e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.16291666666666665,
+      "decision": "refine_inputs",
+      "max_lp_error": 1.1102230246251565e-16
+    },
+    "refined_half": {
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8166666666666668,
+            0.4375,
+            0.3375,
+            0.8125
+          ],
+          "normalized_upper": [
+            0.85,
+            0.4625,
+            0.3625,
+            0.8541666666666666
+          ],
+          "regret": 0.263125,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5666666666666665,
+            0.75,
+            0.6,
+            0.6041666666666666
+          ],
+          "normalized_upper": [
+            0.7000000000000001,
+            0.9,
+            0.8,
+            0.7291666666666666
+          ],
+          "regret": 0.06687500000000003,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.65,
+            0.70625,
+            0.625,
+            0.6458333333333334
+          ],
+          "normalized_upper": [
+            0.6833333333333332,
+            0.74375,
+            0.675,
+            0.6875
+          ],
+          "regret": 0.14208333333333334,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7000000000000001,
+            0.65,
+            0.475,
+            0.5625
+          ],
+          "normalized_upper": [
+            0.7666666666666667,
+            0.7,
+            0.525,
+            0.6041666666666666
+          ],
+          "regret": 0.19791666666666666,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.263125,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.1610416666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.11854166666666661,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.0272916666666667,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.06687500000000003,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.04375000000000005,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.0008333333333333734,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.14208333333333334,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.019166666666666634,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.0377083333333333,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.19791666666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.0989583333333333,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 1.3877787807814457e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.06687500000000003,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 2.7755575615628914e-17
+    }
+  },
+  "sensitivity": [
+    {
+      "lambda": 0,
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_upper": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "regret": 0.17083333333333328,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "regret": 0,
+          "worst_challenger": null,
+          "worst_weights": null
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_upper": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "regret": 0.044166666666666646,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_upper": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "regret": 0.09333333333333324,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.17083333333333328,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.12666666666666662,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.07750000000000001,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": -0.061666666666666606,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": -0.02583333333333332,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": -0.05666666666666658,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.03583333333333329,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.044166666666666646,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": -0.027499999999999934,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": -0.005000000000000015,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.09333333333333324,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.05249999999999994,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 6.938893903907228e-18
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 2.7755575615628914e-17
+    },
+    {
+      "lambda": 0.25,
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8250000000000001,
+            0.44375,
+            0.34375,
+            0.8229166666666666
+          ],
+          "normalized_upper": [
+            0.8416666666666667,
+            0.45625,
+            0.35625,
+            0.84375
+          ],
+          "regret": 0.21697916666666664,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6,
+            0.7875,
+            0.65,
+            0.6354166666666666
+          ],
+          "normalized_upper": [
+            0.6666666666666666,
+            0.8625,
+            0.75,
+            0.6979166666666666
+          ],
+          "regret": 0.02052083333333333,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6583333333333333,
+            0.715625,
+            0.6375,
+            0.65625
+          ],
+          "normalized_upper": [
+            0.6749999999999999,
+            0.734375,
+            0.6625,
+            0.6770833333333334
+          ],
+          "regret": 0.09312500000000003,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7166666666666668,
+            0.6625,
+            0.4875,
+            0.5729166666666666
+          ],
+          "normalized_upper": [
+            0.75,
+            0.6875,
+            0.5125,
+            0.59375
+          ],
+          "regret": 0.14562499999999998,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.21697916666666664,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.14385416666666662,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.09802083333333331,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": -0.017187499999999974,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.02052083333333333,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": -0.006458333333333319,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.018333333333333313,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.09312500000000003,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": -0.004166666666666648,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 1.734723475976807e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.016354166666666642,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.14562499999999998,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.07572916666666663,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 2.7755575615628914e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.02052083333333333,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 2.7755575615628914e-17
+    },
+    {
+      "lambda": 0.5,
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8166666666666668,
+            0.4375,
+            0.3375,
+            0.8125
+          ],
+          "normalized_upper": [
+            0.85,
+            0.4625,
+            0.3625,
+            0.8541666666666666
+          ],
+          "regret": 0.263125,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5666666666666665,
+            0.75,
+            0.6,
+            0.6041666666666666
+          ],
+          "normalized_upper": [
+            0.7000000000000001,
+            0.9,
+            0.8,
+            0.7291666666666666
+          ],
+          "regret": 0.06687500000000003,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.65,
+            0.70625,
+            0.625,
+            0.6458333333333334
+          ],
+          "normalized_upper": [
+            0.6833333333333332,
+            0.74375,
+            0.675,
+            0.6875
+          ],
+          "regret": 0.14208333333333334,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.7000000000000001,
+            0.65,
+            0.475,
+            0.5625
+          ],
+          "normalized_upper": [
+            0.7666666666666667,
+            0.7,
+            0.525,
+            0.6041666666666666
+          ],
+          "regret": 0.19791666666666666,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.263125,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.1610416666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.11854166666666661,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.0272916666666667,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 6.938893903907228e-18
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.06687500000000003,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.04375000000000005,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": -0.0008333333333333734,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.14208333333333334,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.019166666666666634,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 3.469446951953614e-18
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.0377083333333333,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.19791666666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.0989583333333333,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 1.3877787807814457e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.06687500000000003,
+      "decision": "recommend_with_tolerance",
+      "max_lp_error": 2.7755575615628914e-17
+    },
+    {
+      "lambda": 0.75,
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.8083333333333332,
+            0.43125,
+            0.33125,
+            0.8020833333333334
+          ],
+          "normalized_upper": [
+            0.8583333333333334,
+            0.46875,
+            0.36875,
+            0.8645833333333334
+          ],
+          "regret": 0.30927083333333333,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5333333333333332,
+            0.7125,
+            0.55,
+            0.5729166666666666
+          ],
+          "normalized_upper": [
+            0.7333333333333334,
+            0.9375,
+            0.85,
+            0.7604166666666666
+          ],
+          "regret": 0.11447916666666673,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6416666666666666,
+            0.696875,
+            0.6125,
+            0.6354166666666666
+          ],
+          "normalized_upper": [
+            0.6916666666666668,
+            0.753125,
+            0.6875,
+            0.6979166666666666
+          ],
+          "regret": 0.19104166666666667,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.6833333333333335,
+            0.6375,
+            0.4625,
+            0.5520833333333334
+          ],
+          "normalized_upper": [
+            0.7833333333333333,
+            0.7125,
+            0.5375,
+            0.6145833333333334
+          ],
+          "regret": 0.2502083333333333,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.30927083333333333,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 5.551115123125783e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.1782291666666667,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.1390625,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.0717708333333334,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.11447916666666673,
+          "weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.09395833333333338,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 1.3877787807814457e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": 0.01666666666666671,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.19104166666666667,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.04250000000000001,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.05906249999999999,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.2502083333333333,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.12218749999999999,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 1.3877787807814457e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.11447916666666673,
+      "decision": "refine_inputs",
+      "max_lp_error": 5.551115123125783e-17
+    },
+    {
+      "lambda": 1,
+      "alternatives": [
+        {
+          "id": "A1",
+          "nominal": 0.6025,
+          "normalized_nominal": [
+            0.8333333333333334,
+            0.45,
+            0.35,
+            0.8333333333333334
+          ],
+          "normalized_lower": [
+            0.7999999999999999,
+            0.425,
+            0.325,
+            0.7916666666666666
+          ],
+          "normalized_upper": [
+            0.8666666666666667,
+            0.475,
+            0.375,
+            0.875
+          ],
+          "regret": 0.3554166666666666,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        },
+        {
+          "id": "A2",
+          "nominal": 0.7187499999999999,
+          "normalized_nominal": [
+            0.6333333333333333,
+            0.825,
+            0.7,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.5,
+            0.675,
+            0.5,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.7666666666666666,
+            0.975,
+            0.9,
+            0.7916666666666666
+          ],
+          "regret": 0.16291666666666665,
+          "worst_challenger": "A3",
+          "worst_weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ]
+        },
+        {
+          "id": "A3",
+          "nominal": 0.68375,
+          "normalized_nominal": [
+            0.6666666666666666,
+            0.725,
+            0.65,
+            0.6666666666666666
+          ],
+          "normalized_lower": [
+            0.6333333333333333,
+            0.6875,
+            0.6,
+            0.625
+          ],
+          "normalized_upper": [
+            0.7000000000000001,
+            0.7625,
+            0.7,
+            0.7083333333333334
+          ],
+          "regret": 0.23999999999999996,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        },
+        {
+          "id": "A4",
+          "nominal": 0.64375,
+          "normalized_nominal": [
+            0.7333333333333334,
+            0.675,
+            0.5,
+            0.5833333333333334
+          ],
+          "normalized_lower": [
+            0.6666666666666666,
+            0.625,
+            0.45,
+            0.5416666666666666
+          ],
+          "normalized_upper": [
+            0.8000000000000002,
+            0.725,
+            0.55,
+            0.625
+          ],
+          "regret": 0.30249999999999994,
+          "worst_challenger": "A2",
+          "worst_weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "candidate": "A1",
+          "challenger": "A2",
+          "max_difference": 0.3554166666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 1.1102230246251565e-16
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A3",
+          "max_difference": 0.19541666666666666,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A1",
+          "challenger": "A4",
+          "max_difference": 0.15958333333333338,
+          "weights": [
+            0.25,
+            0.4,
+            0.24999999999999992,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A1",
+          "max_difference": 0.11624999999999998,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A3",
+          "max_difference": 0.16291666666666665,
+          "weights": [
+            0.35,
+            0.3,
+            0.24999999999999997,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A2",
+          "challenger": "A4",
+          "max_difference": 0.14416666666666672,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.19999999999999998
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A1",
+          "max_difference": 0.034166666666666685,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A2",
+          "max_difference": 0.23999999999999996,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 2.7755575615628914e-17
+        },
+        {
+          "candidate": "A3",
+          "challenger": "A4",
+          "max_difference": 0.0658333333333334,
+          "weights": [
+            0.35,
+            0.39999999999999997,
+            0.15,
+            0.1
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A1",
+          "max_difference": 0.08041666666666669,
+          "weights": [
+            0.35,
+            0.3,
+            0.15,
+            0.2
+          ],
+          "lp_error": 0.0
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A2",
+          "max_difference": 0.30249999999999994,
+          "weights": [
+            0.25,
+            0.3999999999999999,
+            0.25,
+            0.1
+          ],
+          "lp_error": 5.551115123125783e-17
+        },
+        {
+          "candidate": "A4",
+          "challenger": "A3",
+          "max_difference": 0.14541666666666667,
+          "weights": [
+            0.25,
+            0.3,
+            0.25,
+            0.19999999999999996
+          ],
+          "lp_error": 2.7755575615628914e-17
+        }
+      ],
+      "minimax": "A2",
+      "minimum_regret": 0.16291666666666665,
+      "decision": "refine_inputs",
+      "max_lp_error": 1.1102230246251565e-16
+    }
+  ],
+  "verification": "Every pairwise maximum independently checked with scipy.optimize.linprog(method=highs); tolerance 1e-10; sensitivity monotonicity verified on the fixed robust feasible set."
+}
